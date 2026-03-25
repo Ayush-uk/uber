@@ -1,0 +1,9 @@
+# Root ignores
+**/node_modules/
+**/.vite/
+**/dist/
+**/.env
+
+# OS
+.DS_Store
+Thumbs.db
