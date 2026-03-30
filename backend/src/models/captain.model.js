@@ -61,7 +61,10 @@ const captainSchema = new mongoose.Schema({
     location:{
         ltd:{type:Number},
         lng:{type:Number}
-    }
+    },
+    address:{
+        type:String,
+        default:null
 
 });
 captainSchema.methods.generateAuthToken = function(){
